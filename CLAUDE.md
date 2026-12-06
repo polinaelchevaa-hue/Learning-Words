@@ -14,6 +14,7 @@ Talk to her in Russian. She is not a developer: explain in plain words, no code 
 - `#b1-m4x9` — B1 group (American English File Intermediate): Olga, Rita, Mary → folders 2 "1A. Eating in and out" (same folder as Irina: Food + Cooking) and 3 "1B. Family & Personality" (same folder as Irina and Anita: both modules, Family + Personality adjectives & Zodiac signs; was folder 9 with Family only). Folder 9 (Family-only copy built by `LIB.push` from folder 3's first module) is now unused but kept.
   Old folder 1 (Claude-written "Food", 3 modules, 46 words) is no longer used by any group but is kept in LIB; `FALIAS` carries old "Food" progress to the new name.
 - `#b1b-q6v3` — second B1 group ("B1 group 2"): Catherine, Polina, Katerina (Anastasia dropped out before the start) → folder 2 "1A. Eating in and out" (both modules, Food + Cooking, same folder as Irina; was folder 14 with Food only, now unused but kept).
+- `#md-d3x8` — pair "Maria+Daria": Maria, Daria → folder 0 "1A. Meeting people" (same folder as the A1 group: Meet & Greet, My routine, Jobs).
 - `#teacher-7nq4` — teacher. Opening it once remembers the teacher in that browser; then the bare
   site URL shows the "My groups" dashboard (groups, students, Copy link buttons).
 - `#irina-r5w8` — individual student Irina (group "Irina") → folders 2 "1A. Eating in and out" 3 "1B. Family & Personality" 4 "E1. Practical English – Meeting the parents" 5 "2A. Money" 6 "2B. Changing lives" 7 "3A. On the road" and 8 "3B. Stereotypes"
