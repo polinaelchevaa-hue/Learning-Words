@@ -15,6 +15,7 @@ Talk to her in Russian. She is not a developer: explain in plain words, no code 
   Old folder 1 (Claude-written "Food", 3 modules, 46 words) is no longer used by any group but is kept in LIB; `FALIAS` carries old "Food" progress to the new name.
 - `#b1b-q6v3` — second B1 group ("B1 group 2"): Catherine, Polina, Katerina (Anastasia dropped out before the start) → folder 2 "1A. Eating in and out" (both modules, Food + Cooking, same folder as Irina; was folder 14 with Food only, now unused but kept).
 - `#md-d3x8` — pair "Maria+Daria": Maria, Daria → folder 0 "1A. Meeting people" (same folder as the A1 group: Meet & Greet, My routine, Jobs).
+- `#elizaveta-m5r2` — individual student Elizaveta (group "Elizaveta") → folder 16 "Medicine" (module 1. Illnesses: 44 cards from her lesson screenshots, B1 style, no Russian: 12 symptoms from photos with emoji and no definition, 16 illness/condition cards where the definition is her matching sentence, 3 skin words, 7 treatments, 6 phrasal verbs; Claude-written single-gap examples; emoji pictures; added by `LIB.push`).
 - `#teacher-7nq4` — teacher. Opening it once remembers the teacher in that browser; then the bare
   site URL shows the "My groups" dashboard (groups, students, Copy link buttons).
 - `#irina-r5w8` — individual student Irina (group "Irina") → folders 2 "1A. Eating in and out" 3 "1B. Family & Personality" 4 "E1. Practical English – Meeting the parents" 5 "2A. Money" 6 "2B. Changing lives" 7 "3A. On the road" and 8 "3B. Stereotypes"
